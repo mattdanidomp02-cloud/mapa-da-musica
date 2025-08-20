@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f9ff;
+  color: #002b45;
+  line-height: 1.6;
+}
+header {
+  background: linear-gradient(120deg, #004466, #0077aa);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+header .btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #ffcc00;
+  color: #002b45;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+}
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+section h2 {
+  color: #004466;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+ul li {
+  background: #e6f2ff;
+  margin: 8px 0;
+  padding: 12px;
+  border-left: 6px solid #0077aa;
+}
+#inscricao {
+  text-align: center;
+  background: #0077aa;
+  color: white;
+  border-radius: 12px;
+}
+#inscricao .btn {
+  background: #ffcc00;
+  color: #002b45;
+}
+footer {
+  text-align: center;
+  background: #002b45;
+  color: white;
+  padding: 20px;
+  margin-top: 30px;
+}
